@@ -1,4 +1,3 @@
-
 public class Patient extends Person {
     private String patientId;
     private EmergencyLevel emergencyLevel;
